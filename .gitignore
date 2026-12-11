@@ -1,2 +1,7 @@
+# macOS 시스템 파일 (하위 폴더 어디에 있든 모두 무시됨)
 .DS_Store
-.obsidian/*
+
+# Obsidian: 기기마다 달라지는 설정
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
